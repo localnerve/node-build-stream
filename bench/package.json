@@ -1,6 +1,6 @@
 {
   "name": "node-build-stream-bench",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "private": true,
   "type": "module",
   "description": "Performance benchmark for node-build-stream vs gulp, using the examples/webapp pipeline as the workload. Results accumulate in results/history.jsonl for over-time tracking.",
@@ -16,16 +16,16 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {
-    "autoprefixer": "^10.7.0",
+    "autoprefixer": "^10.7.1",
     "gulp": "^5.0.1",
     "handlebars": "^4.7.10",
-    "postcss": "^8.5.33",
-    "rollup": "^4.68.8",
+    "postcss": "^8.5.34",
+    "rollup": "^4.69.3",
     "sass": "^1.108.2",
     "sitemap": "^10.0.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "typescript": "~7.0.2"
   }
 }
