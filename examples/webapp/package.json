@@ -1,6 +1,6 @@
 {
   "name": "node-build-stream-webapp-example",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "private": true,
   "description": "Full webapp pipeline example for node-build-stream: rollup bundle + env inject (async), sass-to-postcss streaming via through(), robots/llms.txt/security.txt/sitemap/hbs asset generation (async), and fingerprint + ref-rewrite + manifest-merge as pure through() transforms.",
   "type": "module",
@@ -17,9 +17,9 @@
     "autoprefixer": "^10.7.1",
     "handlebars": "^4.7.10",
     "node-build-stream": "file:../..",
-    "postcss": "^8.5.34",
-    "rollup": "^4.69.3",
-    "sass": "^1.108.2",
+    "postcss": "^8.5.35",
+    "rollup": "^4.71.0",
+    "sass": "^1.109.0",
     "sitemap": "^10.0.0"
   }
 }
